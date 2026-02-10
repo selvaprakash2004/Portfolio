@@ -1,0 +1,14 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  background-color: none;
+img{
+  height: 500pxpx;
+  width: 300px;
+  align-self:right;
+}
+
+header{
+  text-align: center;
+}
+}
